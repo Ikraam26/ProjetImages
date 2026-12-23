@@ -1,0 +1,11 @@
+# Fichiers compiles par Eclipse et par build.ps1 (regeneres a chaque compilation)
+bin/
+build/
+*.class
+
+# Fichiers temporaires
+*.tmp
+stg*.png
+~$*
+.DS_Store
+Thumbs.db
